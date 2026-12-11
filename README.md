@@ -21,7 +21,9 @@
 Компилятор — QuickBASIC 4.50. Файл `WFY2KRUS.BAS` должен быть
 сохранён в кодировке OEM 866 (Гитхаб ломает кодировку).
 Собирать командами (можно в dosbox на windows 11)
+
     bc wfy2krus.bas /o /e /x
+	
     link wfy2krus.obj
 
 ## Запуск
