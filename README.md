@@ -1,6 +1,10 @@
 # WFY2KRUS — патч для корректного отображения двухзначного числа года в русской локализации Диспетчера файлов Windows 3.11 Для рабочих групп.
-[Скачать патчер для Windows 98/Windows 11]([https://githubusercontent.com](https://github.com/Kitsunekonyan/WFY2KRUS/releases/tag/Win32_V1.0))
-[Скачать патчер для MS-DOS]([[https://githubusercontent.com](https://github.com/Kitsunekonyan/WFY2KRUS/releases/tag/Win32_V1.0](https://github.com/Kitsunekonyan/WFY2KRUS/releases/tag/V1.0)))
+<p align="center">
+  <strong><a href="https://github.com/Kitsunekonyan/WFY2KRUS/releases/tag/Win32_V1.0">⬇️ Скачать патчер для Windows 95 и выше</a></strong>
+</p>
+<p align="center">
+  <strong><a href="https://github.com/Kitsunekonyan/WFY2KRUS/releases/tag/V1.0">⬇️ Скачать патчер для MS-DOS 6.22</a></strong>
+</p>
 
 Исправляет классический баг WINFILE.EXE из русской Windows 3.11 For Workstation:
 после 1999 года Диспетчер файлов показывает даты как `1/1/:0`
